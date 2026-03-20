@@ -69,7 +69,7 @@ Training progress is logged every 100 steps showing loss and learning rate. Moni
 
 ## License
 
-MIT
+Apache 2.0.
 
 ---
 
